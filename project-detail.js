@@ -35,7 +35,7 @@ const projects = {
     sections: [
       
       {
-        title: '07. Status dan rencana pengembangan',
+        title: 'Status dan rencana pengembangan',
         bullets: [
           'GuardNet AI adalah proyek pengembangan sistem deteksi dini konten yang terindikasi mempromosikan',
           'judi online dengan pendekatan AI multimodal. Sistem ini menggabungkan analisis teks, OCR, indikator',
