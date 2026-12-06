@@ -14,7 +14,7 @@ const projects = {
   'guardnet-ai': {
     category: 'PROJECT DEEP LEARNING',
     title: 'GuardNet AI',
-    image: 'foto/foto judol 3.png',
+    image: 'foto judol 3.png',
 
     lead: 'Sistem deteksi dini konten yang terindikasi mempromosikan judi online. GuardNet AI menggabungkan analisis konten, pemeriksaan bukti pembayaran, pemetaan indikator, dan pencatatan kasus untuk membantu proses dokumentasi serta pelaporan.',
 
